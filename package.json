@@ -1,0 +1,17 @@
+{
+  "author": "iosai2035",
+  "description": "Fortune in One Breath — one line of fortune-cookie wisdom for a person living in 2026: a deterministic Node program that scores 15 hand-written candidate lines against the judge's five criteria and writes the winning line to /output/entry.txt.",
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "main": "main.ts",
+  "name": "fortune-in-one-breath",
+  "private": true,
+  "scripts": {
+    "start": "node main.ts",
+    "test": "node test.mjs"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
